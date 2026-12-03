@@ -1,0 +1,369 @@
+{
+  "runtime_upstream_fetch": false,
+  "dependencies": [
+    {
+      "name": "writing-clearly-and-concisely",
+      "repository": "https://github.com/softaworks/agent-toolkit",
+      "commit": "3027f20f3181758385a1bb8c022d4041dfb4de84",
+      "source_prefix": "skills/writing-clearly-and-concisely/",
+      "files": [
+        {
+          "name": "writing-clearly-and-concisely",
+          "source_path": "LICENSE",
+          "local_path": "references/vendor/writing-clearly-and-concisely/LICENSE",
+          "upstream_sha256": "4b4447da5344f8b2d3a8a19ba8366d1ac7a24d9ab4690bd04576dc772ddf8321",
+          "bytes": 1072,
+          "sha256": "4b4447da5344f8b2d3a8a19ba8366d1ac7a24d9ab4690bd04576dc772ddf8321",
+          "modifications": []
+        },
+        {
+          "name": "writing-clearly-and-concisely",
+          "source_path": "skills/writing-clearly-and-concisely/README.md",
+          "local_path": "references/vendor/writing-clearly-and-concisely/README.md",
+          "upstream_sha256": "cd8241146abf3e7514fdb07a6db2e06c8535a4f78dd1ab471901b2e7fe4db089",
+          "bytes": 6078,
+          "sha256": "33e50333280226a1dad055e2b2276043b5aab4be9f9766e575e6cd2b6bf0e63c",
+          "modifications": [
+            "User-approved distribution adaptation: omit optional Wikipedia appendix/image, remove active references and standalone-install documentation, and direct the second writing pass to the included sibling Avoid AI Writing guide/catalog. Core clarity rules and composition resources retained."
+          ],
+          "local_bytes": 6374
+        },
+        {
+          "name": "writing-clearly-and-concisely",
+          "source_path": "skills/writing-clearly-and-concisely/SKILL.md",
+          "local_path": "references/vendor/writing-clearly-and-concisely/guide.md",
+          "upstream_sha256": "c5f4ecc8bfa7984d0df70d30cea3bfeb824f7b24d31db111d5a1a9a959880575",
+          "bytes": 3768,
+          "sha256": "6cf7debcae9c30b9e746a392ee319e297b01a2d30b9d80e811d8a37c1deaa146",
+          "modifications": [
+            "Renamed entry point SKILL.md to guide.md",
+            "User-approved distribution adaptation: omit optional Wikipedia appendix/image, remove active references and standalone-install documentation, and direct the second writing pass to the included sibling Avoid AI Writing guide/catalog. Core clarity rules and composition resources retained."
+          ],
+          "local_bytes": 3890
+        },
+        {
+          "name": "writing-clearly-and-concisely",
+          "source_path": "skills/writing-clearly-and-concisely/elements-of-style/01-introductory.md",
+          "local_path": "references/vendor/writing-clearly-and-concisely/elements-of-style/01-introductory.md",
+          "upstream_sha256": "248b18596fa18cf63605182688565d25d115c859f602068185f6014c26addbfe",
+          "bytes": 303,
+          "sha256": "248b18596fa18cf63605182688565d25d115c859f602068185f6014c26addbfe",
+          "modifications": []
+        },
+        {
+          "name": "writing-clearly-and-concisely",
+          "source_path": "skills/writing-clearly-and-concisely/elements-of-style/02-elementary-rules-of-usage.md",
+          "local_path": "references/vendor/writing-clearly-and-concisely/elements-of-style/02-elementary-rules-of-usage.md",
+          "upstream_sha256": "8cead3fc56b54ab5fc22e52c14423182fdce2d9535d4c1dda1f8319cac542027",
+          "bytes": 12168,
+          "sha256": "8cead3fc56b54ab5fc22e52c14423182fdce2d9535d4c1dda1f8319cac542027",
+          "modifications": []
+        },
+        {
+          "name": "writing-clearly-and-concisely",
+          "source_path": "skills/writing-clearly-and-concisely/elements-of-style/03-elementary-principles-of-composition.md",
+          "local_path": "references/vendor/writing-clearly-and-concisely/elements-of-style/03-elementary-principles-of-composition.md",
+          "upstream_sha256": "3867f33512ff2f0e965386dbb558579aab43ca10f070bd48d732584b9b5119e0",
+          "bytes": 33622,
+          "sha256": "3867f33512ff2f0e965386dbb558579aab43ca10f070bd48d732584b9b5119e0",
+          "modifications": []
+        },
+        {
+          "name": "writing-clearly-and-concisely",
+          "source_path": "skills/writing-clearly-and-concisely/elements-of-style/04-a-few-matters-of-form.md",
+          "local_path": "references/vendor/writing-clearly-and-concisely/elements-of-style/04-a-few-matters-of-form.md",
+          "upstream_sha256": "150feae0c201def056a96dd25fa5d23e015f53632b21f3bcd7b7266f8197c563",
+          "bytes": 4918,
+          "sha256": "150feae0c201def056a96dd25fa5d23e015f53632b21f3bcd7b7266f8197c563",
+          "modifications": []
+        },
+        {
+          "name": "writing-clearly-and-concisely",
+          "source_path": "skills/writing-clearly-and-concisely/elements-of-style/05-words-and-expressions-commonly-misused.md",
+          "local_path": "references/vendor/writing-clearly-and-concisely/elements-of-style/05-words-and-expressions-commonly-misused.md",
+          "upstream_sha256": "60db286f5166b1b6f4d85a0cc39471b375fbd62d6057d3844533551fb09f2c2d",
+          "bytes": 22310,
+          "sha256": "60db286f5166b1b6f4d85a0cc39471b375fbd62d6057d3844533551fb09f2c2d",
+          "modifications": []
+        }
+      ],
+      "excluded_files": [
+        {
+          "source_path": "skills/writing-clearly-and-concisely/signs-of-ai-writing.md",
+          "upstream_sha256": "06d135c200e1bbfdbe90f433dfbdffeb9c4ea07f028a9a880f4026622e5c10fd",
+          "last_reviewed_local_sha256": "72e70e7bc36dff230811ae64d6b6565d258c8fd6a0a1ea80838e905edb3ccbf2",
+          "excluded_proposed_path": "references/vendor/writing-clearly-and-concisely/signs-of-ai-writing.md",
+          "reason": "User-approved omission of optional Wikipedia research appendix and its linked image; unresolved example-caption and image-metadata issues. Both required writing passes retained.",
+          "distributed": false,
+          "runtime_fetch": false
+        }
+      ]
+    },
+    {
+      "name": "avoid-ai-writing",
+      "repository": "https://github.com/conorbronsdon/avoid-ai-writing",
+      "commit": "f9f626b74b64654788abed23823fb87b6980867d",
+      "version": "3.38.0",
+      "source_prefix": "",
+      "files": [
+        {
+          "name": "avoid-ai-writing",
+          "source_path": "LICENSE",
+          "local_path": "references/vendor/avoid-ai-writing/LICENSE",
+          "upstream_sha256": "4da9b9f0bb899269b6e79fb383b4c3f24ebcadf7352f970871bae3e215401589",
+          "bytes": 1071,
+          "sha256": "4da9b9f0bb899269b6e79fb383b4c3f24ebcadf7352f970871bae3e215401589",
+          "modifications": []
+        },
+        {
+          "name": "avoid-ai-writing",
+          "source_path": "SKILL.md",
+          "local_path": "references/vendor/avoid-ai-writing/guide.md",
+          "upstream_sha256": "2f6dc40a0108dca18fb487033dd6c47b55eb7ca5c8a8a2d0cc3c9de3f54a95f7",
+          "bytes": 33206,
+          "sha256": "2f6dc40a0108dca18fb487033dd6c47b55eb7ca5c8a8a2d0cc3c9de3f54a95f7",
+          "modifications": [
+            "Renamed entry point SKILL.md to guide.md"
+          ]
+        },
+        {
+          "name": "avoid-ai-writing",
+          "source_path": "references/patterns.md",
+          "local_path": "references/vendor/avoid-ai-writing/references/patterns.md",
+          "upstream_sha256": "1553898f974ae45e589d31a9c7f613a0ad04f155ee527911a8a87489127646ae",
+          "bytes": 108951,
+          "sha256": "bded63d73ab0c04526f3fe627fcb3f97f963e035fc4b8dff05adf949fd34265b",
+          "modifications": [
+            "Adapted editing-contract reference from ../SKILL.md to ../guide.md after entry-point rename."
+          ]
+        },
+        {
+          "name": "avoid-ai-writing",
+          "source_path": "scripts/check-style.js",
+          "local_path": "references/vendor/avoid-ai-writing/scripts/check-style.js",
+          "upstream_sha256": "a7265f5b5dd3312c4cafa5d395300cdf6156876ef60b499cde06f63eea8a374f",
+          "bytes": 9653,
+          "sha256": "a7265f5b5dd3312c4cafa5d395300cdf6156876ef60b499cde06f63eea8a374f",
+          "modifications": []
+        },
+        {
+          "name": "avoid-ai-writing",
+          "source_path": "scripts/normalize-quotes.js",
+          "local_path": "references/vendor/avoid-ai-writing/scripts/normalize-quotes.js",
+          "upstream_sha256": "9d3ee6f66d8e70041a66d60a41d60fc53ea6308c20728e48cbb71dc2493bfb65",
+          "bytes": 5003,
+          "sha256": "9d3ee6f66d8e70041a66d60a41d60fc53ea6308c20728e48cbb71dc2493bfb65",
+          "modifications": []
+        },
+        {
+          "name": "avoid-ai-writing",
+          "source_path": "scripts/markdown-prose.js",
+          "local_path": "references/vendor/avoid-ai-writing/scripts/markdown-prose.js",
+          "upstream_sha256": "bd3cc9a98081728f9b663c4943b38e3bf2ceea389721b45bb5abccba0b916903",
+          "bytes": 13005,
+          "sha256": "bd3cc9a98081728f9b663c4943b38e3bf2ceea389721b45bb5abccba0b916903",
+          "modifications": []
+        },
+        {
+          "name": "avoid-ai-writing",
+          "source_path": "detector/patterns.js",
+          "local_path": "references/vendor/avoid-ai-writing/detector/patterns.js",
+          "upstream_sha256": "58a64c7a6ff28bdc7c32d4daee39985657598634a6ed926b5eaf551e9d099f33",
+          "bytes": 183499,
+          "sha256": "445d66da754dfcf866b536e26a9d9fc328b566948f21be569d9a82357ec297d0",
+          "modifications": [
+            "User-authorized two-line readability adaptation at upstream lines 72-73: represent literal invisible character range with explicit Unicode escapes; preserve the same code points and u/gu flags. No other detector-code changes. Exhaustive isolated regex equivalence and global-operation samples passed."
+          ],
+          "local_bytes": 183523
+        },
+        {
+          "name": "avoid-ai-writing",
+          "source_path": "detector/CATEGORIES.md",
+          "local_path": "references/vendor/avoid-ai-writing/detector/CATEGORIES.md",
+          "upstream_sha256": "f46191bcfcf4bac5abdd48cb33777e26a068fcfb90a6d6121e4fb85fdcc63a33",
+          "bytes": 16729,
+          "sha256": "f46191bcfcf4bac5abdd48cb33777e26a068fcfb90a6d6121e4fb85fdcc63a33",
+          "modifications": []
+        },
+        {
+          "name": "avoid-ai-writing",
+          "source_path": "detector/validate.js",
+          "local_path": "references/vendor/avoid-ai-writing/detector/validate.js",
+          "upstream_sha256": "00c36a802373e263120325c4180e34d7bf2f64196f850b76226e90a09c7f22c9",
+          "bytes": 23404,
+          "sha256": "00c36a802373e263120325c4180e34d7bf2f64196f850b76226e90a09c7f22c9",
+          "modifications": []
+        },
+        {
+          "name": "avoid-ai-writing",
+          "source_path": "examples/prose.json",
+          "local_path": "references/vendor/avoid-ai-writing/examples/prose.json",
+          "upstream_sha256": "720a208037e469e3e4234aa41a05d13f9600dc6d562e40e033c41f0fa7fead3f",
+          "bytes": 413,
+          "sha256": "720a208037e469e3e4234aa41a05d13f9600dc6d562e40e033c41f0fa7fead3f",
+          "modifications": []
+        },
+        {
+          "name": "avoid-ai-writing",
+          "source_path": "examples/README.md",
+          "local_path": "references/vendor/avoid-ai-writing/examples/README.md",
+          "upstream_sha256": "d1e0ca4d2c100b2f276253a9964506b3a92a161068ca327f9c4f06e77e04bc39",
+          "bytes": 6921,
+          "sha256": "d1e0ca4d2c100b2f276253a9964506b3a92a161068ca327f9c4f06e77e04bc39",
+          "modifications": []
+        },
+        {
+          "name": "avoid-ai-writing",
+          "source_path": "examples/technical.json",
+          "local_path": "references/vendor/avoid-ai-writing/examples/technical.json",
+          "upstream_sha256": "f44c732fa3d222b997fa1310f2b74e1c2d6d619c3e47249833a66816b08cc969",
+          "bytes": 576,
+          "sha256": "f44c732fa3d222b997fa1310f2b74e1c2d6d619c3e47249833a66816b08cc969",
+          "modifications": []
+        },
+        {
+          "name": "avoid-ai-writing",
+          "source_path": "NOTICE.md",
+          "local_path": "references/vendor/avoid-ai-writing/NOTICE.md",
+          "upstream_sha256": "cced9e526a6fcdd9f3fcf47e282227c768b644db82e17b6dec886d9b3e8ce709",
+          "bytes": 974,
+          "sha256": "cced9e526a6fcdd9f3fcf47e282227c768b644db82e17b6dec886d9b3e8ce709",
+          "modifications": []
+        }
+      ]
+    }
+  ],
+  "credited_upstream_sources": [
+    {
+      "repository": "https://github.com/blader/humanizer",
+      "relationship": "Credited by Avoid AI Writing guide and pattern reference for voice and editorial patterns.",
+      "evidence_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+      "evidence_source_path": "LICENSE",
+      "evidence_url": "https://raw.githubusercontent.com/blader/humanizer/a32f24407364c74c812b43c15926d638bee1e072/LICENSE",
+      "license": "MIT",
+      "retained_license": "LICENSES/MIT-blader-humanizer.txt",
+      "retained_license_sha256": "4ac4810254ab36d45419141aeb8e69bf50652cfafe5b2dab947d06d44e5cbf96",
+      "historical_derivation_revision": "Not asserted; evidence snapshot is not proof of the revision used by upstream."
+    },
+    {
+      "repository": "https://github.com/isatimur/de-slop",
+      "relationship": "Credited by Avoid AI Writing guide for source-fidelity guardrails.",
+      "evidence_commit": "4349a8af4116d6f02b38d62f4b19e66108c4aada",
+      "evidence_source_path": "LICENSE",
+      "evidence_url": "https://raw.githubusercontent.com/isatimur/de-slop/4349a8af4116d6f02b38d62f4b19e66108c4aada/LICENSE",
+      "license": "MIT",
+      "retained_license": "LICENSES/MIT-isatimur-de-slop.txt",
+      "retained_license_sha256": "4200544a4d86b07bc3a0740d4f8efc7859b008f11df35d11daa574dc2be1f036",
+      "historical_derivation_revision": "Not asserted; evidence snapshot is not proof of the revision used by upstream."
+    },
+    {
+      "repository": "https://github.com/brandonwise/humanizer",
+      "relationship": "Credited by Avoid AI Writing pattern reference for vocabulary-tier approach.",
+      "evidence_commit": "4b9b9bee384aea139f599133d2de1e1ceaee71a3",
+      "evidence_source_path": "LICENSE",
+      "evidence_url": "https://raw.githubusercontent.com/brandonwise/humanizer/4b9b9bee384aea139f599133d2de1e1ceaee71a3/LICENSE",
+      "license": "MIT",
+      "retained_license": "LICENSES/MIT-brandonwise-humanizer.txt",
+      "retained_license_sha256": "2f76d2119ad46949e8434f8f0b1c13ded919d5e7200abb7db4d2872378ff7d80",
+      "historical_derivation_revision": "Not asserted; evidence snapshot is not proof of the revision used by upstream."
+    },
+    {
+      "repository": "https://github.com/welttowelt/stop-slop-refined",
+      "relationship": "Credited by Avoid AI Writing pattern reference for editorial clarity rules.",
+      "evidence_commit": "1d384cd0b6577ce5ad15297c8e867334e0ba1af1",
+      "evidence_source_path": "LICENSE",
+      "evidence_url": "https://raw.githubusercontent.com/welttowelt/stop-slop-refined/1d384cd0b6577ce5ad15297c8e867334e0ba1af1/LICENSE",
+      "license": "MIT",
+      "retained_license": "LICENSES/MIT-welttowelt-stop-slop-refined.txt",
+      "retained_license_sha256": "72380798af61d6131287b0dd3c8dc5345535df641002fece3a02d7ef109c5f8e",
+      "historical_derivation_revision": "Not asserted; evidence snapshot is not proof of the revision used by upstream."
+    },
+    {
+      "repository": "https://github.com/Aboudjem/humanizer-skill",
+      "relationship": "Credited by Avoid AI Writing pattern reference for editorial rules.",
+      "evidence_commit": "ae6ce56474cd68d1eb130f1a4c9984a7befcafc2",
+      "evidence_source_path": "LICENSE",
+      "evidence_url": "https://raw.githubusercontent.com/Aboudjem/humanizer-skill/ae6ce56474cd68d1eb130f1a4c9984a7befcafc2/LICENSE",
+      "license": "MIT",
+      "retained_license": "LICENSES/MIT-Aboudjem-humanizer-skill.txt",
+      "retained_license_sha256": "192fce177e861e3b0e6888edbd74fcd42b6e05da542d55c62f1cf8070af81528",
+      "historical_derivation_revision": "Not asserted; evidence snapshot is not proof of the revision used by upstream."
+    },
+    {
+      "repository": "https://github.com/simonw/tools",
+      "relationship": "Credited in Avoid AI Writing detector comments for LLM cliché highlighter patterns; Apache-2.0 source notice retained.",
+      "evidence_commit": "cc28a25d1684e7a4274368807bf0d12d4c9e555a",
+      "evidence_source_path": "LICENSE",
+      "evidence_url": "https://raw.githubusercontent.com/simonw/tools/cc28a25d1684e7a4274368807bf0d12d4c9e555a/LICENSE",
+      "license": "Apache-2.0",
+      "retained_license": "LICENSES/Apache-2.0-simonw-tools.txt",
+      "retained_license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "historical_derivation_revision": "Not asserted; evidence snapshot is not proof of the revision used by upstream."
+    },
+    {
+      "repository": "https://github.com/joshuadavidthomas/agent-skills",
+      "relationship": "Historical Writing Clearly and Concisely skill text and modern resource adaptations, directly credited by softaworks; retained complete Josh Thomas MIT notice.",
+      "evidence_commit": "dd2ead06cf2927168b886971b4de41f76c8c2aa8",
+      "evidence_source_path": "LICENSE",
+      "evidence_url": "https://raw.githubusercontent.com/joshuadavidthomas/agent-skills/dd2ead06cf2927168b886971b4de41f76c8c2aa8/LICENSE",
+      "license": "MIT",
+      "retained_license": "LICENSES/MIT-joshuadavidthomas-agent-skills.txt",
+      "retained_license_sha256": "3137c31bb3dff5e35c8b2fc4ad2086104ea8277e34e1414e19eaf2587732254b",
+      "historical_derivation_revision": "Historical-directory comparison supports reuse but does not prove the exact revision copied by softaworks."
+    }
+  ],
+  "custom_work_license": "MIT",
+  "resource_attribution": [
+    {
+      "scope": "references/vendor/writing-clearly-and-concisely/guide.md and modern resource adaptations",
+      "notices": [
+        "references/vendor/writing-clearly-and-concisely/LICENSE",
+        "LICENSES/MIT-joshuadavidthomas-agent-skills.txt"
+      ],
+      "credit": "Leonardo Flores; Josh Thomas; credited obra/the-elements-of-style source",
+      "evidence_repositories": [
+        {
+          "url": "https://github.com/obra/the-elements-of-style",
+          "evidence_commit": "05fc4f0d2b97b7c042dd9949ad658568e4a1324e",
+          "declaration": "README identifies underlying historical text as public domain; no LICENSE/NOTICE file found in examined tree. No invented MIT notice."
+        }
+      ]
+    },
+    {
+      "scope": "references/vendor/writing-clearly-and-concisely/elements-of-style/",
+      "underlying_work": "William Strunk Jr., The Elements of Style; upstream describes 1918 work.",
+      "digitized_source": "https://www.gutenberg.org/ebooks/37134",
+      "digitizer_credit": "Jana Srna and the Online Distributed Proofreading Team; images credited to Internet Archive/American Libraries in official search evidence.",
+      "status_evidence": "Official Gutenberg indexed record labels underlying ebook Public domain in the USA. Not a worldwide determination.",
+      "limits": [
+        "Exact digital edition/conversion ancestry not proved.",
+        "Direct Gutenberg source/license-body retrieval returned maintenance responses; branded redistribution terms not certified.",
+        "Preserve retained MIT notices for modern contributions; do not label all historical text newly MIT."
+      ]
+    }
+  ],
+  "original_work_license": {
+    "spdx_id": "MIT",
+    "path": "LICENSE",
+    "copyright_notice": "Copyright (c) 2026 Colin",
+    "scope": "Original root digest workflow and integration documentation; third-party files retain their own notices/source-specific treatment."
+  },
+  "package_notices": [
+    {
+      "path": "LICENSE",
+      "sha256": "fdb218e5e8a882cda87ae15c7bee6662a9ea954127ab5eb56a3e3c443c7c7931"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "e44deec17ccbcf776fa9c0b9fbadefb72306e20fa02c9e88eeef8709e3241d47"
+    },
+    {
+      "path": "LICENSES/README.md",
+      "sha256": "927ef03892a753ef7455f468e782e03492cd0f0e0c464fa6d9b4fcfc9552b702"
+    },
+    {
+      "path": "references/vendor/writing-clearly-and-concisely/ATTRIBUTION.md",
+      "sha256": "c460a898702746da15d92f9d78771fe9839d287c7b841eb298e07489f505e767"
+    }
+  ]
+}
